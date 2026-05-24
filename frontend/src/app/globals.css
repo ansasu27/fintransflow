@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --exec-canvas: #f1f2f4;
+  --exec-surface: #ffffff;
+  --exec-surface-header: #ffffff;
+  --exec-surface-muted: #f4f5f7;
+  --exec-surface-hover: #eceef1;
+  --exec-border: #e1e4ea;
+  --exec-border-subtle: #eceef2;
+  --exec-border-strong: #d5d9e2;
+  --exec-border-emphasis: #b8bec9;
+  --exec-text: #1b1f26;
+  --exec-text-secondary: #3d4450;
+  --exec-text-muted: #5f6677;
+  --exec-text-placeholder: #8b93a4;
+  --exec-text-disabled: #7a8190;
+  --exec-ring: #4a5568;
+  --exec-table-head: #f6f7f9;
+  --exec-table-hover: #f3f4f6;
+  --exec-table-selected: #e9ebef;
+  --exec-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --exec-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --exec-overlay-scrim: rgba(27, 31, 38, 0.42);
+  --exec-timeline-line: #d5d9e2;
+  --exec-timeline-dot-complete: #94a3b8;
+  --exec-timeline-dot-current: #334155;
+  --background: var(--exec-canvas);
+  --foreground: var(--exec-text);
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
